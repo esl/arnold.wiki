@@ -5,6 +5,6 @@ Please find below the wiki layout about Arnold
 > * [Contribution Guide](https://github.com/esl/arnold/wiki/Getting-Started#contribution-guides)
 > * [Project Status](https://github.com/esl/arnold/wiki/Getting-Started#project-status)
 > * [Future Plans](https://github.com/esl/arnold/wiki/Getting-Started#future-plans)
-* [Structure](https://github.com/esl/arnold/wiki/Getting-Started)
+* [Structure](https://github.com/esl/arnold/wiki/Structure)
 > * Sensor
 > * Neural Network
