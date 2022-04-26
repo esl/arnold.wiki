@@ -12,11 +12,16 @@ Arnold is a time-series data forecasting tool made with Elixir. Arnold heavily d
 
 Before cloning the repository make sure that you have `Elixir 1.13` and `OTP-24` installed on your machine.
 
-## Cloning
+## Getting the repo
+
+You can clone directly the repository or try implementing new features, fixing current issues from a separate fork.
 
 ```
 git clone https://github.com/esl/arnold.git
 ```
 
 
+# Project Status
+* **Version**: 0.6.2
+# Future plans
 
