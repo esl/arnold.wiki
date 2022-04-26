@@ -50,10 +50,10 @@ lib
     └── utils.ex
 ```
 # Application
-# Sensor
-# Neural Network
-# Load Balancer
-# Plug
-# Statistics
 # Database
+# Load Balancer
+# Neural Network
+# Plug
+# Sensor
+# Statistics
 # Utilities
