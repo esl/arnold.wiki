@@ -53,7 +53,7 @@ lib
 # Database
 # Load Balancer
 # Neural Network
-# Plug
+# Plug (RestAPI)
 # Sensor
 # Statistics
 # Utilities
