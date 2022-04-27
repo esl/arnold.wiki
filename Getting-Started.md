@@ -44,6 +44,8 @@ When you finished working push your changes into a separate pull request to pass
 # Project Status
 * **Version**: 0.6.2
 * **Code coverage**: `missing value`
+* **Maintainers**: Tamás Lengyel
+* **Contact**: `tamas.lengyel@erlang-solutions.com`
 
 # Future plans
 * Unit tests
