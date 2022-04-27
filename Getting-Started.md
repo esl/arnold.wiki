@@ -41,6 +41,8 @@ When you finished working push your changes into a separate pull request to pass
 * Make sure that all public functions have specifications
 * Write unit tests for your changes.
 
+# Comparision
+
 # Project Status
 * **Version**: 0.6.2
 * **Code coverage**: `missing value`
