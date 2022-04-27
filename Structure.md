@@ -59,12 +59,20 @@ lib
     └── utils.ex
 ```
 # Application
+
 ## Arnold
 Contains the main functions for communication with other nodes or applications.
 * `Arnold.feed/4` writing data to sensors
 * `Arnold.predict/3` Gets a prediction
 * `Arnold.predict/2` Gets a prediction. Uses the UUID of the `node_id` and `metric_name` or as called in Arnold `sensor_id`
 * `Arnold.analyse/4` Gets the analysis information for a specific sensor.
+
+## Application
+Fetches the port number for the rest API and sets up the mnesia database with the help of [Memento](https://github.com/sheharyarn/memento).
+Also starts the supervisors and the manager.
+
+## Manager
+
 # Database
 # Load Balancer
 # Neural Network
