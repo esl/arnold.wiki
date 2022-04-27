@@ -6,6 +6,15 @@ Arnold has 7 components. Most of them have one main module or API for interactio
 * **Sensor**: API for a sensor can be called from other modules
 * **Agent**: Stores the sensor cache, only used inside the `Arnold.Sensor` namespace.
 
+## Useful phrases
+* **NodeID**: Name of the node (or application) where the metrics are coming from
+* **SensorID**: Metric name
+* **SensorUUID**: UUID combination made with `Arnold.Utilities.id/2` from the `NodeID` and `SensorID`. The `id` field for a sensor.
+* **Sensor**: Processing incoming metric values for one metric. Contains the `hourly`, `daily`, and `weekly` incoming metrics alongside the predictions.
+* **Dataset**: Struct that is sent to the neural network model (Axon model) during the training process.
+* **Simple prediction**: Predictions made with [Exponential Smoothing algorithms](https://otexts.com/fpp3/expsmooth.html)
+* **Complex prediction**: Predictions made with the Axon model state
+
 ## Files
 ```
 lib
@@ -50,6 +59,12 @@ lib
     └── utils.ex
 ```
 # Application
+## Arnold
+Contains the main functions for communication with other nodes or applications.
+* `Arnold.feed/4` writing data to sensors
+* `Arnold.predict/3` Gets a prediction
+* `Arnold.predict/2` Gets a prediction. Uses the UUID of the `node_id` and `metric_name` or as called in Arnold `sensor_id`
+* `Arnold.analyse/4` Gets the analysis information for a specific sensor.
 # Database
 # Load Balancer
 # Neural Network
