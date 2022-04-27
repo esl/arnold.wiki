@@ -14,6 +14,7 @@ Arnold has 7 components. Most of them have one main module or API for interactio
 * **Dataset**: Struct that is sent to the neural network model (Axon model) during the training process.
 * **Simple prediction**: Predictions made with [Exponential Smoothing algorithms](https://otexts.com/fpp3/expsmooth.html)
 * **Complex prediction**: Predictions made with the Axon model state
+* **Tag**: Time tag, that defines the window for the training data, the number of values needed to calculate an upper-tier metric. From the hourly metrics, the daily gets calculated as the average of the past window. Check the [docs](https://esl.github.io/arnold/Arnold.Sensor.html#t:tag/0) for more information.
 
 ## Files
 ```
@@ -72,6 +73,7 @@ Fetches the port number for the rest API and sets up the mnesia database with th
 Also starts the supervisors and the manager.
 
 ## Manager
+Responsible for sending incoming data to the correct sensor [agent](https://hexdocs.pm/elixir/1.13.4/Agent.html), saving sensors every 5 second and marks metrics for training if they have reached their thresholds defined by the time tag.
 
 # Database
 # Load Balancer
